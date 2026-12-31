@@ -90,6 +90,7 @@ create -->issues --> assign
 -- create repository 
 -- invitation developers 
 -- create project : tasks 
+-- handel branch : tasks ---------- link (pr: issue) ----> description pull request Closes #id_issue
 
 
 

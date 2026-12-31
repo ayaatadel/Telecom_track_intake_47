@@ -1,0 +1,29 @@
+Abdalrahman Alaa Rabie Ahmad  : navbar
+Abdelrahman Tarek Saad        : about 
+Ahmed Abdelnaser Ahmed Ali    : contact us
+ahmed mohammed tharwat ali    : location (map)
+Aml Essam Ibrahim             : all products (cards)
+Habiba Hesham Sayed           : all users (cards)
+Habiba Sabry Mabrouk Abo Bakr : all categories (cards)
+Mohamed Hani Hamdi            : form register
+Muhammad Ashraf Muhammad      : form login
+Ola Muhammed Mahmoud Ahmed    : section developrs (cards + imgs (people) + name + description) 
+Reham Amr Mohammd Zidan       : footer
+
+
+================ Team Organization ================
+
+-- team 1
+Abdalrahman Alaa Rabie Ahmad  
+Abdelrahman Tarek Saad
+Ahmed Abdelnaser Ahmed Ali
+ahmed mohammed tharwat ali
+-- team 2
+Aml Essam Ibrahim
+Habiba Hesham Sayed 
+Habiba Sabry Mabrouk Abo Bakr
+-- team 3
+Mohamed Hani Hamdi 
+Muhammad Ashraf Muhammad 
+Ola Muhammed Mahmoud Ahmed
+Reham Amr Mohammd Zidan

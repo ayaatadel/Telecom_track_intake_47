@@ -74,3 +74,16 @@ git switch feat/login-function
         --> git add . 
         --> git commit -m "msg"
         --> git push origin feat/login-function
+
+
+
+============= stash : save code without making add or commit 
+
+create : git stash 
+create stash + msg : git stash -m "msg"
+list : git stash list 
+show data in stash + save in list : git stash apply
+show data in stash + delete from list : git stash pop
+clear stash list : git stash clear 
+delete specific stash : git stash drop id_stash : stash@{0}
+
