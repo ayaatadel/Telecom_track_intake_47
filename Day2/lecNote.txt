@@ -29,3 +29,19 @@
     
 
 == Remote
+
+
+==================== merge between master & footer 
+
+--- footer : git switch footer 
+
+git status (add , commit) || git add . || git commit -m "msg"
+
+git merge master =========> conflict ====> solve conflict  ===> git commit
+                ==========> No Conflict ====> automatic merge 
+---------------------------------------
+git switch master  
+git status (add , commit) || git add . || git commit -m "msg"
+git merge footer =========> conflict ====> solve conflict  ===> git commit
+                ==========> No Conflict ====> automatic merge 
+
