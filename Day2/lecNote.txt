@@ -37,11 +37,11 @@
 
 git status (add , commit) || git add . || git commit -m "msg"
 
-git merge master =========> conflict ====> solve conflict  ===> git commit
+git merge master =========> conflict ====> solve conflict  ===> git add . , git commit -m "msg"
                 ==========> No Conflict ====> automatic merge 
 ---------------------------------------
 git switch master  
 git status (add , commit) || git add . || git commit -m "msg"
-git merge footer =========> conflict ====> solve conflict  ===> git commit
+git merge footer =========> conflict ====>  solve conflict  ===> git add . , git commit -m "msg"
                 ==========> No Conflict ====> automatic merge 
 
