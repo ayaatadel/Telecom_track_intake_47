@@ -1,0 +1,73 @@
+ 1- Senior merge branches with master ----
+
+--------- Clone --------- starts write code 
+-- master 
+ -- git branch test/login 
+ --git switch test/login 
+ -- git push origin test/login 
+ -- code ---> git add . || git commit 
+ -- git push origin  test/login  
+
+
+
+---------- updates -----
+
+git switch test/login 
+
+git status  (add , commit)
+
+git pull origin test/login  ======> conflict ===> git push origin test/login 
+                           
+                           ========> every Thing Up to date
+                             ------- code  ====> add || commit 
+                             -- git push origin test/login  
+
+
+
+-------- Create New Branch  (new Task)--------
+(master) --> git swicth master || git pull origin master
+git branch newBranchName
+git swicth newBranchName
+git push origin newBranchName
+----- code 
+--- git add .
+--- git commit -m "msg"
+git push origin newBranchName
+
+
+
+
+----------- I Will Merge Master with My Branch ----------------
+
+-1-- commnads local 
+
+--------- Clone --------- starts write code 
+-- master 
+ -- git branch test/login 
+ --git switch test/login 
+ -- git push origin test/login 
+ -- code ---> git add . || git commit 
+ -- git push origin  test/login
+ -- git pull origin master -------------> merge master in my branch
+            
+            --===> conflict : solve conflict ===> add , commit ==>git push origin  test/login
+             ========> every Thing Up to date
+
+============== merege my branch in master =====
+git switch master 
+git pull origin master  --===> conflict : solve conflict ===> add , commit ==>git push origin  test/login
+                           ========> every Thing Up to date
+
+                           git pull origin test/login --===> conflict : solve conflict ===> add , commit ==>git push origin  master
+                           ========> every Thing Up to  date 
+                           ========> auto merge ====> add , commit ==>git push origin  master
+
+
+-2-- Pull Request (PR)
+
+
+
+
+
+
+
