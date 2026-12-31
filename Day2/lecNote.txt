@@ -59,13 +59,17 @@ Feature  (task )handel login function
 ================== updates on task  (every individual merge master with his branch)==============
 
 git switch feat/login-function 
--- git status  (add , commit)
+-- git status  (add , commit) 
 -- git pull origin feat/login-function =========> conflict ====> solve conflict  ===> git commit
                                      ==========> No Conflict ====> automatic merge 
 
+ --> git push origin feat/login-function
+
 -- git pull origin master =========> conflict ====> solve conflict  ===> git commit
                                      ==========> No Conflict ====> automatic merge 
-                        
+
+--> git push origin feat/login-function     
+
 === code 
         --> git add . 
         --> git commit -m "msg"
