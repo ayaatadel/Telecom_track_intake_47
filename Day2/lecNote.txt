@@ -45,3 +45,28 @@ git status (add , commit) || git add . || git commit -m "msg"
 git merge footer =========> conflict ====> solve conflict  ===> git commit
                 ==========> No Conflict ====> automatic merge 
 
+
+======================================= All Steps : ============
+
+Feature  (task )handel login function 
+:  create branch  (master): git switch -c feat/login-function  (first time) 
+- git push origin feat/login-function 
+- code -------> done 
+-- git status  (add , commit)
+-- git push origin feat/login-function
+
+
+================== updates on task  (every individual merge master with his branch)==============
+
+git switch feat/login-function 
+-- git status  (add , commit)
+-- git pull origin feat/login-function =========> conflict ====> solve conflict  ===> git commit
+                                     ==========> No Conflict ====> automatic merge 
+
+-- git pull origin master =========> conflict ====> solve conflict  ===> git commit
+                                     ==========> No Conflict ====> automatic merge 
+                        
+=== code 
+        --> git add . 
+        --> git commit -m "msg"
+        --> git push origin feat/login-function
