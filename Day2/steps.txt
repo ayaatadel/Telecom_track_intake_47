@@ -1,0 +1,68 @@
+================ local merge (features related with each other)==
+
+Auth : login , register 
+
+------ git switch master : git pull origin master
+git branch feat/auth
+git push origin  feat/auth
+
+1---------------------------- login --------------
+(auth || master ) 
+
+git branch feat/login  
+
+git switch feat/login 
+
+git pull origin master 
+
+---  code ------ 
+git add .
+git commit -m ""
+
+git merge feat/auth =============> auth upload 
+
+
+---------- git switch feat/auth   
+git status (add , commit) 
+git mereg feat/login   ===========> function login added on auth
+--------------------
+git push origin feat/auth ========> remote branch has code of login
+
+git pull origin master  ========> (new updates master)
+
+git push origin feat/auth  =================================> updated 
+
+
+
+********************************* add register on auth ********************
+(master || auth )
+
+git branch feat/register
+git switch feat/register
+git pull origin feat/auth  
+git pull origin master  ==== (conflict)=========> updated (auth + master)
+
+
+code ======= 
+
+git add .
+git commit -m ""
+
+git merge feat/auth 
+
+---------- git switch feat/auth 
+git status (add , commit) ------------> 
+git pull origin feat/auth  =========> add , commit (conflict)
+git merge feat/register 
+git push origin feat/auth
+git pull origin master 
+git push origin feat/auth ==================> update (login , register , master)
+
+
+
+
+
+
+
+
+
