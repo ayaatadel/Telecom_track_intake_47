@@ -63,7 +63,15 @@ git pull origin master  --===> conflict : solve conflict ===> add , commit ==>gi
                            ========> auto merge ====> add , commit ==>git push origin  master
 
 
--2-- Pull Request (PR)
+-2-- Pull Request (PR) 
+
+--- pull request (merge master in footer)
+  
+  ----------> GITHUB : Merge between branches and each other 
+
+--- auto merge (no conflicts) :  master merge in footer
+--- conflict : solve conflict :(1- merge in master and footer , new branch has merge ====> pull request)
+  ----------> Repo : PUblic  --- not collaborator ----> add ====> PR
 
 
 
