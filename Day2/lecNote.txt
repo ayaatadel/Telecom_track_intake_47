@@ -16,3 +16,16 @@
 - create Branch : git branch branchName : git branch feat/navbar 
 - switch Branch : git switch feat/navbar 
 - create + switch Branch : git switch -c feat/footer
+- list local branches : git branch
+- list remote branches : git branch -r
+- list (remote + local) branches : git branch -a
+
+============== Delete Branch ==========
+ 
+--- changes > changes in master : changes in this branch must be in master (merge with master)
+---- force delete : delete branch with out merge with master 
+
+== local 
+    
+
+== Remote
