@@ -77,5 +77,24 @@ git pull origin master  --===> conflict : solve conflict ===> add , commit ==>gi
 
 
 
+============= issues , project , pull request 
+
+issues : assign task for any one 
+        --- error : alert 
+===========
+project : handel all tasks (notion) 
+
+create -->issues --> assign 
+
+================================== ecommerce 
+-- create repository 
+-- invitation developers 
+-- create project : tasks 
+
+
+
+
+
+
 
 
