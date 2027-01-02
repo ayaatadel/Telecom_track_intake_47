@@ -1,0 +1,14 @@
+---------- Search : stashing + try it + take screen from stash list
+
+1- in File Names.txt : write your name and be careful to not delete any name In File
+
+-- in file (about.html) :create branch with name of feature in file(index.txt) with name convension + mereg branch with master
+
+2- Every one create organization and add team members in index.txt team members file and handle rules to every one in your team 
+
+-- add me as owner in your organization and owner in team
+-- create  repo + add memebers (different rules) + add me 
+
+-- create project on repo + 3 issue in project on organization and assign each issue to member 
+
+3- take fork from this repo and add folder has screeen git_stash ,  and ask pull request to add it to my repo https://github.com/ayaatadel/fork_task 
